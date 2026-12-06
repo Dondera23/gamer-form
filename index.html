@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link href="./index.css" rel="stylesheet">
 
   <title>Frontend Mentor | Gamer sign-up form</title>
 </head>
@@ -12,56 +15,88 @@
   <div id="container">
     <div class="top-card">
       <div class="logo">
-        <img src="./assets/images/logo.svg">
-        <h6>0/5 READY</h6>
+        <img src="./assets/images/logo.svg" id="logo-img">
+        <h6><span id="num">0/5</span> READY</h6>
       </div>
-      <h1><strong>//</strong> Join the Nexus</h1>
+      <h1><span id="join">//</span> Join the Nexus</h1>
       <h5 class="init">Initialize your NEONCORE identity</h5>
+      <hr></hr>
+      <div class="state">
+        <h6>Operator ID</h6>
+        <h6>Unassigned</h6>
+      </div>
     </div>
-    <hr></hr>
     <div class="bottom-card">
-
+      <div>
+        <h6>New Operator</h6>
+        <h6>All Required</h6>
+      </div>
+      <hr></hr>
+      <div>
+        <h6><span>></span> Callsign</h6>
+        <input type="text" placeholder="e.g. Vortex_07">
+        <p>3–20 characters: letters, numbers, _ or -</p>
+      </div>
+      <div>
+        <h6><span>></span> Email</h6>
+        <input type="text" placeholder="you@example.com">
+      </div>
+      <div>
+        <h6><span>></span> Password</h6>
+        <input type="text">
+        <p>At least 8 characters</p>
+      </div>
+      <div>
+        <h6><span>></span> Confirm Password</h6>
+        <input type="text">
+      </div>
+      <div>
+        <input type="checkbox">
+        <p>I accept the Terms and Privacy Policy.</p>
+      </div>
+      <button>
+        Initialize Account
+      </button>
     </div>
   </div>
 
   <!-- Operator ID readout (on tablet and mobile it becomes a one-line strip: Operator ID + callsign) -->
-  Operator ID
+
   <!-- Dynamic: ready count, then "Provisioned" after success -->
   <!-- Dynamic: "Unassigned" until the callsign is valid, then the callsign -->
-  Unassigned
+ 
 
-  Callsign
+  <!-- Callsign
   Email
   Password
   Confirm
-  Terms
+  Terms -->
 
   <!-- Dynamic: row statuses -->
-  Pending
+  <!-- Pending
   Required
   OK
-  Locked
+  Locked -->
 
   <!-- Dynamic: fault codes shown on a row when its field has an error -->
-  Missing
+  <!-- Missing
   Too short
   Too long
   Bad character
   Malformed
-  Mismatch
+  Mismatch -->
 
   <!-- Brand column ends -->
 
   <!-- Sign-up form starts -->
 
-  New operator
+  <!-- New operator
   All fields required
-  <!-- Mobile -->
+  Mobile ---
   All required
 
   > Callsign
   e.g. Vortex_07
-  3–20 characters: letters, numbers, _ or -
   Enter a callsign
   Use at least 3 characters
   Use 20 characters or fewer
@@ -70,40 +105,40 @@
   > Email
   you@example.com
   Enter your email
-  Enter a valid email, like you@example.com
+  Enter a valid email, like you@example.com -->
 
-  > Password
+  <!-- > Password -->
   <!-- Show / hide password button -->
-  At least 8 characters
+  <!-- At least 8 characters -->
   <!-- Dynamic: password strength -->
-  Weak
+  <!-- Weak
   Fair
   Good
   Strong
   Enter a password
   Use at least 8 characters
 
-  > Confirm password
+  > Confirm password -->
   <!-- Show / hide password button -->
-  Confirm your password
+  <!-- Confirm your password
   Passwords don't match
 
   I accept the Terms and Privacy Policy.
   Accept the terms to continue
 
-  Initialize account
+  Initialize account -->
   <!-- Loading -->
-  Transmitting_
+  <!-- Transmitting_
 
-  Already an operator? Log in
+  Already an operator? Log in -->
 
   <!-- Sign-up form ends -->
 
   <!-- Success view starts -->
-
+<!-- 
   // Handshake complete
   Operator [callsign] provisioned. Your account is ready.
-  Continue to log in
+  Continue to log in -->
 
   <!-- Success view ends -->
 
