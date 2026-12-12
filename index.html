@@ -7,6 +7,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
   <link href="./index.css" rel="stylesheet">
 
   <title>Frontend Mentor | Gamer sign-up form</title>
@@ -22,8 +25,8 @@
       <h5 class="init">Initialize your NEONCORE identity</h5>
       <hr class="line"></hr>
       <div class="state">
-        <h6>Operator ID</h6>
-        <h6>Unassigned</h6>
+        <h6 class="id-text">Operator ID</h6>
+        <h6 class="id-text">Unassigned</h6>
       </div>
     </div>
     <div class="bottom-card">
@@ -32,23 +35,29 @@
         <h6>All Required</h6>
       </div>
       <hr class="line"></hr>
-      <div>
-        <h6><span>></span> Callsign</h6>
-        <input type="text" placeholder="e.g. Vortex_07">
+      <div class="info-cont">
+        <h6 class="info"><span class="arrow">></span> Callsign</h6>
+        <input type="text" placeholder="e.g. Vortex_07" class="field">
         <p>3–20 characters: letters, numbers, _ or -</p>
       </div>
-      <div>
-        <h6><span>></span> Email</h6>
-        <input type="text" placeholder="you@example.com">
+      <div class="info-cont">
+        <h6 class="info"><span class="arrow">></span> Email</h6>
+        <input type="text" placeholder="you@example.com" class="field">
       </div>
-      <div>
-        <h6><span>></span> Password</h6>
-        <input type="text">
+      <div class="info-cont">
+        <h6 class="info"><span class="arrow">></span> Password</h6>
+        <input type="text" class="field">
+        <div id="bar-cont">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
         <p>At least 8 characters</p>
       </div>
-      <div>
-        <h6><span>></span> Confirm Password</h6>
-        <input type="text">
+      <div class="info-cont">
+        <h6 class="info"><span class="arrow">></span> Confirm Password</h6>
+        <input type="text" class="field">
       </div>
       <div>
         <input type="checkbox">
