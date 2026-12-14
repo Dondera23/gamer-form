@@ -35,6 +35,7 @@ body {
       font-optical-sizing: auto;
       color: hsl(204 60% 97%);
       text-transform: uppercase;
+      margin-bottom: 12px;
     }
     #join{
       color: hsl(77 90% 59%);
@@ -42,15 +43,29 @@ body {
     .init{
       text-transform: uppercase;
       letter-spacing: 1.5px;
-      font-weight: 200;
+      font-weight: 400;
+      font-size: 14px;
+      margin-top: 0;
+      font-family: "JetBrains Mono", monospace;
+      font-optical-sizing: auto;
+      font-style: normal;
     }
     .state{
       display: inline-flex;
       width: 100%;
-      font-weight: 300;
       justify-content: space-between;
       text-transform: uppercase;
-      letter-spacing: 4px;
+      letter-spacing: 3px;
+
+      .id-text{
+      font-weight: 300;
+      font-size: 14px;
+      font-family: "JetBrains Mono", monospace;
+      font-optical-sizing: auto;
+      font-style: normal;
+      color: hsl(211 13% 55%);
+      margin-top: 8px;
+    }
     }
 
     .logo{
@@ -66,9 +81,10 @@ body {
   };
 
   .bottom-card{
-    background-color: hsl(211 30% 13%);
+    background-color: hsl(210 39% 7%);
     border: 2px solid hsl(211 22% 24%);
     position: relative;
+    
     
    
     /* width: 100%; */
@@ -81,43 +97,76 @@ body {
       justify-content: space-between;
       width: 100%;
       text-transform: uppercase;
-      font-size: 18px;
+      font-family: "JetBrains Mono", monospace;
+      font-optical-sizing: auto;
+      font-style: normal;
 
       .new-op{
         color: hsl(204 60% 97%);
-        font-weight: 300;
+        font-weight: 100;
+        font-size: 15px;
+        margin-bottom: 8px;
       }
-    }
-
-    .id-text{
-      transform: scaleY(6);
+      .required{
+        font-weight: 100;
+        font-size: 15px;
+        margin-bottom: 8px;
+      }
     }
   
     .info-cont{
       /* background-color: rgb(86, 86, 189); */
       
       .arrow{
-        margin-right: 4px;
         font-weight: 700;
-        font-size: 18px;
+        font-size: 16px;
+        color: hsl(77 67% 39%);
+        font-family: "JetBrains Mono", monospace;
+        font-optical-sizing: auto;
+        font-style: normal;
       }
     .field{
-      width: 98%;
+      width: 300px;
       margin-top: 1px;
       height: 52px;
+      margin-left: auto;
+      margin-right: auto;
+      background-color: hsl(214 37% 4%);
+      border: 1px solid hsl(211 13% 55%);
+      padding: 5px 20px;
     }
       .info{
         text-transform: uppercase;
-        font-size: 12px;
+        font-size: 14px;
         letter-spacing: 3px;
         margin-bottom: 7px;
+        font-family: "JetBrains Mono", monospace;
+        font-optical-sizing: auto;
+        font-style: normal;
+        color: hsl(211 13% 55%);
+        font-weight: 500;
       }
     }
     p{
-      font-size: 11px;
-      letter-spacing: 2px;
+      font-size: 13px;
+      font-weight: 300;
+      font-family: "JetBrains Mono", monospace;
+      font-optical-sizing: auto;
+      font-style: normal;
+      color: hsl(211 13% 55%);
+      font-weight: 500;
     }
 
+  }
+  
+  input::placeholder {
+    color: hsl(211 13% 55%);         
+    font-size: 18px; 
+    font-weight: 500;
+    font-family: "JetBrains Mono", monospace;
+    font-optical-sizing: auto;
+    font-style: normal; 
+    left: 10px;
   }
 
   .bottom-card::before {
