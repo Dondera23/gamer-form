@@ -15,60 +15,84 @@
   <title>Frontend Mentor | Gamer sign-up form</title>
 </head>
 <body>
-  <div id="container">
-    <div class="top-card">
-      <div class="logo">
-        <img src="./assets/images/logo.svg" id="logo-img">
-        <h6><span id="num">0/5</span> READY</h6>
-      </div>
-      <h1><span id="join">//</span> Join the Nexus</h1>
-      <h5 class="init">Initialize your NEONCORE identity</h5>
-      <hr class="line"></hr>
-      <div class="state">
-        <h6 class="id-text">Operator ID</h6>
-        <h6 class="id-text">Unassigned</h6>
-      </div>
-    </div>
-    <div class="bottom-card">
-      <div id="op">
-        <h6 class="new-op">New Operator</h6>
-        <h6 class="required">All Required</h6>
-      </div>
-      <hr class="line"></hr>
-      <div class="info-cont">
-        <h6 class="info"><span class="arrow">></span> Callsign</h6>
-        <input type="text" placeholder="e.g. Vortex_07" class="field">
-        <p>3–20 characters: letters, numbers, _ or -</p>
-      </div>
-      <div class="info-cont">
-        <h6 class="info"><span class="arrow">></span> Email</h6>
-        <input type="text" placeholder="you@example.com" class="field">
-      </div>
-      <div class="info-cont">
-        <h6 class="info"><span class="arrow">></span> Password</h6>
-        <input type="text" class="field">
-        <!-- <div id="bar-cont">
-          <div class="bar"></div>
-          <div class="bar"></div>
-          <div class="bar"></div>
-          <div class="bar"></div>
-        </div> -->
-        <p>At least 8 characters</p>
-      </div>
-      <div class="info-cont">
-        <h6 class="info"><span class="arrow">></span> Confirm Password</h6>
-        <input type="text" class="field">
-      </div>
-      <div>
-        <input type="checkbox">
-        <p>I accept the Terms and Privacy Policy.</p>
-      </div>
-      <button>
-        Initialize Account
-      </button>
-    </div>
-  </div>
+  <main class="page">
+    <section class="hero">
+      <header class="brand-row">
+        <div class="brand">
+          <img class="mark" src="./assets/images/logo.svg" alt="NEONCORE">
+        </div>
+        <p class="ready"><span>0/5</span> READY</p>
+      </header>
 
+      <h1><span class="slash">//</span> JOIN THE<br>NEXUS</h1>
+      <p class="sub">Initialize your NEONCORE identity</p>
+      <hr class="rule">
+      <div class="meta">
+        <span>Operator ID</span>
+        <span>Unassigned</span>
+      </div>
+    </section>
+
+    <form class="card">
+      <div class="card-head">
+        <h2>New Operator</h2>
+        <p>All Required</p>
+      </div>
+      <hr class="rule">
+
+      <label class="field">
+        <span class="label"><span class="arrow">&gt;</span> Callsign</span>
+        <input type="text" placeholder="e.g. Vortex_07">
+        <span class="hint">3–20 characters: letters, numbers, _ or -</span>
+      </label>
+
+      <label class="field">
+        <span class="label"><span class="arrow">&gt;</span> Email</span>
+        <input type="email" placeholder="you@example.com">
+      </label>
+
+      <label class="field">
+        <span class="label"><span class="arrow">&gt;</span> Password</span>
+        <span class="secret">
+          <input type="password">
+          <button class="eye" type="button" aria-label="Show password">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </button>
+        </span>
+        <span class="bars">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </span>
+        <span class="hint">At least 8 characters</span>
+      </label>
+
+      <label class="field">
+        <span class="label"><span class="arrow">&gt;</span> Confirm Password</span>
+        <span class="secret">
+          <input type="password">
+          <button class="eye" type="button" aria-label="Show password">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </button>
+        </span>
+      </label>
+
+      <label class="terms">
+        <input type="checkbox">
+        <span>I accept the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</span>
+      </label>
+
+      <button class="submit" type="submit">Initialize Account</button>
+      <p class="login">Already an operator? <a href="#">Log in</a></p>
+    </form>
+  </main>
   <!-- Operator ID readout (on tablet and mobile it becomes a one-line strip: Operator ID + callsign) -->
 
   <!-- Dynamic: ready count, then "Provisioned" after success -->
@@ -144,7 +168,7 @@
   <!-- Sign-up form ends -->
 
   <!-- Success view starts -->
-<!-- 
+  <!-- 
   // Handshake complete
   Operator [callsign] provisioned. Your account is ready.
   Continue to log in -->
